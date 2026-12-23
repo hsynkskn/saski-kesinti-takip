@@ -137,8 +137,14 @@
       "bitis": "19 Aralık 13:00",
       "nedeni": "ANA ŞEBEKE ARIZASI",
       "etkilenen": "ÇARŞAMBA / CANLI MAH. / ,ÇARŞAMBA / ÇAY MAH. / ,ÇARŞAMBA / HASBAHÇE MAH. /"
+    },
+    "23 Aralık 14:00|ANA ŞEBEKE ARIZASI|ÇARŞAMBA / ORTA MAH. / ,ÇARŞAMBA / ÇAY MAH. /": {
+      "baslangic": "23 Aralık 14:00",
+      "bitis": "23 Aralık 17:00",
+      "nedeni": "ANA ŞEBEKE ARIZASI",
+      "etkilenen": "ÇARŞAMBA / ORTA MAH. / ,ÇARŞAMBA / ÇAY MAH. /"
     }
   },
-  "toplam_kesinti": 23,
-  "guncellemeler": 23
+  "toplam_kesinti": 24,
+  "guncellemeler": 24
 }
