@@ -143,8 +143,14 @@
       "bitis": "23 Aralık 17:00",
       "nedeni": "ANA ŞEBEKE ARIZASI",
       "etkilenen": "ÇARŞAMBA / ORTA MAH. / ,ÇARŞAMBA / ÇAY MAH. /"
+    },
+    "26 Aralık 14:00|ANA ŞEBEKE ARIZASI|ÇARŞAMBA / KİRAZLIKÇAY MAH. /": {
+      "baslangic": "26 Aralık 14:00",
+      "bitis": "26 Aralık 16:00",
+      "nedeni": "ANA ŞEBEKE ARIZASI",
+      "etkilenen": "ÇARŞAMBA / KİRAZLIKÇAY MAH. /"
     }
   },
-  "toplam_kesinti": 24,
-  "guncellemeler": 24
+  "toplam_kesinti": 25,
+  "guncellemeler": 25
 }
